@@ -10,6 +10,7 @@ import {
 } from "react-router-dom";
 import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 // Pages
 import Home from "./pages/Home";
@@ -105,6 +106,7 @@ const Layout = ({ children }) => {
 function App() {
   return (
     <Router>
+      <SpeedInsights />
       <Layout>
         <ToastContainer
           position="bottom-right"
